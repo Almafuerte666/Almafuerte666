@@ -38,4 +38,4 @@ Graduado de **Analista en Informática** en la Universidad Nacional de San Anton
 ---
 
 ### Contacto
-* **LinkedIn:** [https://www.linkedin.com/in/nicolas-maggi-analista/]
+* **LinkedIn:** (https://www.linkedin.com/in/nicolas-maggi-analista/)
